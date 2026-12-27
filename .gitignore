@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+.papers/
+*.log
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+.codex/
+.idea/
+.vscode/
+*.pyc
